@@ -14,8 +14,4 @@ A responsive weather application built using React and OpenWeather API.
 - CSS
 - OpenWeather API
 
-## 📸 Preview
-(Add screenshot below)
 
-## 🔗 Live Demo
-(Coming soon)
